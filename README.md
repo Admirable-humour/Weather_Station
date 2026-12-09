@@ -1,4 +1,4 @@
-# WeatherStation
+# Weather Station
 
 An Arduino Nano (ATmega328P) weather station that measures temperature, relative humidity, barometric pressure, mean sea level (MSL) pressure, and estimated altitude using an AHT10, a BMP280, and an SSD1306 128x64 OLED display. All calculations use fixed-point integer arithmetic to keep flash and RAM usage low.
 
