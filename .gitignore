@@ -1,0 +1,14 @@
+# Local configuration / secrets
+src/config/LocalConfig.h
+
+# Build artifacts
+build/
+*.elf
+*.hex
+*.bin
+*.eep
+
+# Editor / OS files
+.vscode/
+.DS_Store
+Thumbs.db
