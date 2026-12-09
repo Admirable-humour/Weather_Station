@@ -5,7 +5,7 @@ An Arduino Nano (ATmega328P) weather station that measures temperature, relative
 ## Features
 
 - Dual-sensor temperature fusion using a fixed-point scalar Kalman filter
-- Automatic online bias estimation and compensation for the BMP280 temperature sensor
+- Automatic runtime bias estimation and compensation for the BMP280 temperature sensor
 - Sensor health tracking, plausibility filtering, and automatic I2C re-initialization on repeated failures
 - Sea-level pressure (MSL) reduction and barometric altitude estimation using integer math
 - 128x64 SSD1306 OLED dashboard with a 2x2 reading grid and sample countdown bar
@@ -90,8 +90,6 @@ WeatherStation/
    - `SAMPLE_INTERVAL_MS`: Sensor sampling period in milliseconds (default `60000UL`).
    - `UI_REFRESH_MS`: Display refresh interval in milliseconds (default `1000UL`).
    - `SERIAL_BAUD`: Serial monitor baud rate (default `115200UL`).
-
-`src/config/LocalConfig.h` is listed in `.gitignore` so personal location settings are not committed to public repositories.
 
 ## Building and Uploading
 
